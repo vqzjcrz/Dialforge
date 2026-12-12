@@ -1,6 +1,6 @@
 # Dialforge
 
-Source of the Dialforge site (GitHub Pages): bold, modern Garmin Connect IQ watch faces and apps.
+Source of the Dialforge site: bold, modern Garmin Connect IQ watch faces and apps.
 
-The site is generated and updated automatically by the Dialforge autopilot (`site` job). Edits made
-by hand here will be overwritten on the next update.
+The site lives on the `gh-pages` branch and is generated and updated automatically by the Dialforge
+autopilot (`site` job in vqzjcrz/IQ-Stats). Hand edits on `gh-pages` are overwritten on the next update.
