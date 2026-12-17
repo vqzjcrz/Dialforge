@@ -1,6 +1,6 @@
-# Dialforge
+# Peakframe
 
-Source of the Dialforge site (GitHub Pages): bold, modern Garmin Connect IQ watch faces and apps.
+Source of the Peakframe site (GitHub Pages): bold, modern Garmin Connect IQ watch faces and apps.
 
-The site is generated and updated automatically by the Dialforge autopilot (`site` job). Edits made
+The site is generated and updated automatically by the autopilot (`site` job in vqzjcrz/IQ-Stats). Edits made
 by hand here will be overwritten on the next update.
