@@ -1,4 +1,4 @@
-# Dialforge
+# Peakframe
 
 Source of the Dialforge site: bold, modern Garmin Connect IQ watch faces and apps.
 
